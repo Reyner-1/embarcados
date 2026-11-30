@@ -1,0 +1,18 @@
+# Ordem de inicialização do serviço
+[Unit]
+Description= Blenk LED
+# carrega após o modo multiusuário, para organizar os arquivos
+After=multi-user.target
+
+# Configurações
+[Service]
+# Principal script executado
+ExecStart=/home/sel/Documentos/Pratica5/blenk.py
+# Script que é feito ao terminar o serviço
+ExecStop=/home/sel/Documentos/Pratica5/blenk_stop.py
+user=sel
+
+# Configurações para habilitar o serviço no boot
+[Install]
+# Vincula o serviço à inicialização padrão do sistema
+WantedBy=multi-user.target
