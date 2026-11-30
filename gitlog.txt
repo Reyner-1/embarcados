@@ -1,0 +1,28 @@
+commit 9ef0bb8c5f329689ccf1aa82b8f683097b14f606
+Author: Reyner-1 <reynergodoy@usp.br>
+Date:   Mon Nov 30 19:46:07 2026 -0300
+
+    Add files via upload
+
+ blenk.py         | 14 ++++++++++++++
+ blenk_py.service | 18 ++++++++++++++++++
+ blenk_stop.py    | 12 ++++++++++++
+ 3 files changed, 44 insertions(+)
+
+commit 0a6fb7531c4309f2733fd3d723b25aa37fdad657
+Author: Reyner-1 <reynergodoy@usp.br>
+Date:   Mon Nov 30 19:44:11 2026 -0300
+
+    Create README.md
+
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 9934ac2c7f489a916af21da52564a6a76d71d047
+Author: Reyner-1 <reynergodoy@usp.br>
+Date:   Mon Nov 30 17:56:12 2026 -0300
+
+    Clean initial upload
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
