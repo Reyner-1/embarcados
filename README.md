@@ -74,3 +74,11 @@ sudo systemctl disable blenk_py.service  # desativar no boot
   sed -i 's/\r$//' blenk_py.service
   ```
 - No arquivo `.service` o campo de usuário está escrito como `user=sel`. O `systemd` diferencia maiúsculas de minúsculas, então o nome correto da diretiva é `User=sel`. Com `user=` em minúsculas, o `systemd` pode ignorá-la e executar o serviço como `root`.
+
+## Imagens
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/a1f5ac5e-623a-4676-94ee-cdbbd6a4001f" />
+
+<img width="1156" height="521" alt="image" src="https://github.com/user-attachments/assets/33683e84-f7e3-4854-8ecc-da6ee2bd0783" />
+
+
